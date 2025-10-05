@@ -1,3 +1,6 @@
+
+
+
 import { FC } from "react";
 import { Line } from "react-chartjs-2";
 import {
@@ -58,21 +61,21 @@ const RSIChart: FC<Props> = ({ rsi }) => {
         position: "top" as const,
         labels: {
           color: "#374151",
-          font: { size: 14, weight: "600" },
+          font: { size: 14, weight: "bold" as const }, // fixed
         },
       },
       tooltip: {
         backgroundColor: "#1f2937",
         titleColor: "#f9fafb",
         bodyColor: "#f9fafb",
-        titleFont: { size: 14, weight: "bold" },
+        titleFont: { size: 14, weight: "bold" as const },
         bodyFont: { size: 12 },
       },
       title: {
         display: true,
         text: "RSI Chart",
         color: "#111827",
-        font: { size: 16, weight: "bold" },
+        font: { size: 16, weight: "bold" as const },
       },
     },
     scales: {

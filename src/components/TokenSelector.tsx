@@ -1,3 +1,5 @@
+
+
 import { Dispatch, FC, SetStateAction } from "react";
 import { TokenData } from "../types";
 
@@ -11,11 +13,11 @@ const TokenSelector: FC<Props> = ({ tokens, selectedToken, setSelectedToken }) =
   const selectStyle: React.CSSProperties = {
     padding: "10px 16px",
     borderRadius: "12px",
-    border: "1px solid #d1d5db", // Tailwind gray-300
-    backgroundColor: "#f9fafb", // gray-50
+    border: "1px solid #d1d5db",
+    backgroundColor: "#f9fafb",
     fontSize: "16px",
     fontWeight: 600,
-    color: "#111827", // gray-900
+    color: "#111827",
     cursor: "pointer",
     outline: "none",
     boxShadow: "0 2px 6px rgba(0,0,0,0.05)",
